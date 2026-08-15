@@ -6,7 +6,7 @@ subtitle: PhD Student, <a href='https://engineering.tamu.edu/cse/index.html'>Dep
 
 profile:
   align: right
-  image: yukai-yang.jpg
+  image: new_selfie.JPG
   image_circular: false
 
 news: true
