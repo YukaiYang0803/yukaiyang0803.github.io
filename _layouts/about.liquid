@@ -42,9 +42,7 @@ layout: default
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
-      <h2>
-        News
-      </h2>
+      <h2>News</h2>
       {% include news.liquid limit=true %}
     {% endif %}
 
@@ -58,10 +56,8 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        Selected Publications
-      </h2>
-      <strong>*</strong> denotes equal contributions 
+      <h2>Selected Publications</h2>
+      <strong>*</strong> denotes equal contributions
       {% include selected_papers.liquid %}
     {% endif %}
 
@@ -79,3 +75,56 @@ layout: default
     {% endif %}
   </article>
 </div>
+
+{% if site.serve_schema_org %}
+  {% comment %}
+    Explicit ProfilePage/Person structured data for the homepage, in addition to the
+    theme's default WebSite schema in _includes/metadata.liquid. This gives search
+    engines an unambiguous "this page is about this specific Person, affiliated with
+    this specific university" signal, which helps disambiguate from other people who
+    share the same name.
+  {% endcomment %}
+  {% assign profile_sameas = '' | split: ',' %}
+  {% if site.orcid_id %}
+    {% assign profile_sameas = profile_sameas | push: 'https://orcid.org/' | append: site.orcid_id %}
+  {% endif %}
+  {% if site.scholar_userid %}
+    {% capture scholar_link %}https://scholar.google.com/citations?user={{ site.scholar_userid }}{% endcapture %}
+    {% assign profile_sameas = profile_sameas | push: scholar_link %}
+  {% endif %}
+  {% if site.github_username %}
+    {% capture github_link %}https://github.com/{{ site.github_username }}{% endcapture %}
+    {% assign profile_sameas = profile_sameas | push: github_link %}
+  {% endif %}
+  {% if site.linkedin_username %}
+    {% capture linkedin_link %}https://www.linkedin.com/in/{{ site.linkedin_username }}{% endcapture %}
+    {% assign profile_sameas = profile_sameas | push: linkedin_link %}
+  {% endif %}
+  {% if site.dblp_url %}
+    {% assign profile_sameas = profile_sameas | push: site.dblp_url %}
+  {% endif %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "{{ site.first_name }} {{ site.last_name }}",
+        "jobTitle": "PhD Student",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Texas A&M University"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "University of Chicago" },
+          { "@type": "CollegeOrUniversity", "name": "New York University" }
+        ],
+        "email": "mailto:{{ site.email }}",
+        "url": "{{ site.url }}{{ site.baseurl }}/"
+        {% if profile_sameas != blank %},
+        "sameAs": {{ profile_sameas | jsonify }}
+        {% endif %}
+      }
+    }
+  </script>
+{% endif %}
