@@ -16,14 +16,17 @@ social: true
 
 Hi there! I am Yukai Yang, a PhD student in the Department of Computer Science & Engineering at Texas A&M University <img src='/assets/img/tamu-logo.svg' alt='TAMU' style='height:1.2em; vertical-align:middle;'>, advised by Professors [Yu Zhang](https://yuzhimanhua.github.io/) and [Yang Shen](https://shen-lab.github.io/).
 
-<div style="background: rgba(40,140,100,0.06);
+<div style="display: flow-root;
+            background: rgba(40,140,100,0.06);
             border: 1px solid #8fb5a5;
             border-left: 4px solid #36866b;
             border-radius: 6px;
             padding: 12px 16px;
             margin: 18px 0;">
   <strong>Open to Summer 2027 Research Internships</strong><br>
-  I am interested in opportunities in AI for Biology and LLM research. Feel free to reach out via <a href="mailto:yukaiyang0803@gmail.com">email</a>!
+  I am interested in opportunities in AI for Biology and LLM research.
+  Feel free to reach out via
+  <a href="mailto:yukai@tamu.com">email</a>!
 </div>
 
 My research interests lie in **AI for Biology (AI4Bio)** and **LLMs for Science**, with a particular focus on **Representation Learning** and **Uncertainty Quantification**. I aim to develop reliable and interpretable machine learning methods for scientific discovery. My current research explores memory and reasoning in LLM agents, with an emphasis on scientific applications.
