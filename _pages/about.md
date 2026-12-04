@@ -14,7 +14,7 @@ selected_papers: false
 social: true
 ---
 
-Hi there! I am Yukai Yang, a PhD student in the Department of Computer Science & Engineering at Texas A&M University <img src='/assets/img/tamu-logo.svg' alt='TAMU' style='height:1.2em; vertical-align:middle;'>, advised by Professors [Yu Zhang](https://yuzhimanhua.github.io/) and [Yang Shen](https://shen-lab.github.io/).
+Hi there! I am Yukai Yang, a CS PhD student at Texas A&M University <img src='/assets/img/tamu-logo.svg' alt='TAMU' style='height:1.2em; vertical-align:middle;'>, advised by Professors [Yu Zhang](https://yuzhimanhua.github.io/) and [Yang Shen](https://shen-lab.github.io/).
 
 <div style="display: flow-root;
             background: rgba(40,140,100,0.06);
