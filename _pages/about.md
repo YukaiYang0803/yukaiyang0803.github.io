@@ -26,7 +26,7 @@ Hi there! I am Yukai Yang, a CS PhD student at Texas A&M University <img src='/a
   <strong>Open to Summer 2027 Research Internships</strong><br>
   I am interested in opportunities in AI for Biology and LLM research.
   Feel free to reach out via
-  <a href="mailto:yukai@tamu.com">email</a>!
+  <a href="mailto:yukai@tamu.edu">email</a>!
 </div>
 
 My research interests lie in **AI for Biology (AI4Bio)** and **LLMs for Science**, with a particular focus on **Representation Learning** and **Uncertainty Quantification**. I aim to develop reliable and interpretable machine learning methods for scientific discovery. My current research explores memory and reasoning in LLM agents, with an emphasis on scientific applications.
